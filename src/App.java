@@ -25,5 +25,9 @@ public class App {
          * Output: 0
          * 
          */
+        String s = ")()())";
+        Solution solution = new Solution();
+        int result = solution.longestValidParentheses(s);
+        System.out.println("The given String is: " + s + " and the largest valid parentheses is: " + result);
     }
 }
